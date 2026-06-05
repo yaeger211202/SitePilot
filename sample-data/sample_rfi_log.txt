@@ -1,0 +1,105 @@
+RFI LOG
+Project: 445 Maple Street Mixed-Use Development
+Project Manager: Jason Whitfield
+General Contractor: Horizon Build Group
+Owner: Maple Street Partners LLC
+Current Date: June 3, 2026
+
+============================================================
+
+RFI #001
+Date Submitted: May 10, 2026
+Submitted By: Horizon Build Group
+Title: Structural detail clarification — Level 3 beam connection at Gridline C/3
+Status: OPEN — OVERDUE
+Due Date: May 20, 2026
+Days Outstanding: 14
+Description: The structural drawings (S-301) show a W18x35 beam at gridline C/3, but detail sheet S-501 shows a W16x40 for the same location. Need clarification on the correct beam size before steel fabrication can begin. Fabricator (ABC Steel) is holding the shop drawing resubmittal pending this answer.
+Assigned To: Apex Structural Engineers (EOR) — Tom Russo
+Priority: CRITICAL — Steel fabrication is on hold. Delivery scheduled June 15.
+Notes: Multiple calls to Apex. Tom Russo confirmed verbal response by end of week June 5.
+
+------------------------------------------------------------
+
+RFI #002
+Date Submitted: May 12, 2026
+Submitted By: Pacific Plumbing (Plumbing Subcontractor)
+Title: Roof drain leader locations conflict with structural framing
+Status: OPEN
+Due Date: May 27, 2026
+Days Outstanding: 7
+Description: Roof drain leader locations shown on plumbing drawing P-201 conflict with structural framing members at gridlines B4 and D6. The leaders as drawn would penetrate a W12x26 beam. Requesting revised leader locations or structural engineer review and approval of a beam penetration.
+Assigned To: Karen Webb (MEP Coordinator) to coordinate with Apex Structural
+Priority: MEDIUM — Must resolve before roof framing sets
+
+------------------------------------------------------------
+
+RFI #003
+Date Submitted: May 14, 2026
+Submitted By: Volt Electric (Electrical Subcontractor)
+Title: Emergency egress lighting circuit routing — Level 2 corridor
+Status: ANSWERED / CLOSED
+Answer Date: May 21, 2026
+Description: Confirmed routing per architect's markup on RFI #003 return. Route all emergency egress circuits via dedicated conduit in corridor ceiling above Level 2 drop ceiling. Conduit to be painted red and labeled "EMERGENCY" per Life Safety code.
+Assigned To: CLOSED
+
+------------------------------------------------------------
+
+RFI #004
+Date Submitted: May 20, 2026
+Submitted By: Horizon Build Group
+Title: Exterior window glazing specification does not meet energy code U-value
+Status: OPEN
+Due Date: June 3, 2026
+Days Outstanding: 5
+Description: Specified glass (PPG Solarban 70XL, 1-inch insulated unit) has a calculated U-value of 0.28. The project energy compliance report and Title 24 compliance require U-0.25 or better. Current spec will fail the energy model. Need architect/energy consultant to confirm an acceptable alternate product or issue a design revision. Possible cost impact if different glazing system is required.
+Assigned To: Lisa Park (Architect — Silverline Architecture), Green Building Solutions (Energy Consultant)
+Priority: HIGH — May impact building permit compliance. Energy consultant review estimated response June 9.
+
+------------------------------------------------------------
+
+RFI #005
+Date Submitted: May 22, 2026
+Submitted By: Keystroke Masonry (Masonry Subcontractor)
+Title: CMU coursing at Stair Tower 2 does not align with window sill heights
+Status: OPEN
+Due Date: June 5, 2026
+Days Outstanding: 3
+Description: Standard 8-inch CMU coursing at Stair Tower 2 does not align with window sill heights shown on architectural drawing A-301. The discrepancy is approximately 2.25 inches at Level 2 and compounds at each level above. Masonry subcontractor requests direction: provide custom block coursing, revise window schedule, or accept the discrepancy with an architectural solution.
+Assigned To: Lisa Park (Silverline Architecture)
+Priority: MEDIUM
+
+------------------------------------------------------------
+
+RFI #006
+Date Submitted: May 25, 2026
+Submitted By: Horizon Build Group
+Title: Elevator pit waterproofing — owner approval required for spec substitution
+Status: OPEN — AWAITING OWNER INPUT
+Due Date: June 1, 2026
+Days Outstanding: 2 (overdue)
+Description: The project specification calls for crystalline waterproofing (Xypex or equal) in the elevator pit. Contractor proposes substituting a sheet membrane system (Carlisle CCW-700) which is equivalent in performance and approximately $4,800 less expensive. Per contract, owner approval is required for any specification substitutions in Division 7.
+Assigned To: Maria Santos (Owner Representative — Maple Street Partners LLC)
+Priority: HIGH — Elevator pit concrete pour is scheduled June 10. Approval needed no later than June 5.
+
+============================================================
+
+SUMMARY
+Open RFIs: 5
+Closed RFIs: 1
+
+Critical Path Issues:
+- RFI #001 overdue 14 days — steel fabrication blocked — delivery date June 15 at risk
+- RFI #006 overdue 2 days — owner decision needed by June 5 for June 10 pour
+
+Upcoming Due Dates:
+- RFI #006: Was due June 1 (OVERDUE)
+- RFI #004: June 3 (TODAY)
+- RFI #005: June 5
+- RFI #002: May 27 (OVERDUE — rechecked, actually 7 days outstanding)
+
+Waiting On:
+- Apex Structural Engineers: RFI #001 (critical)
+- Silverline Architecture: RFI #004, RFI #005
+- Owner / Maria Santos: RFI #006
+- Karen Webb / MEP: RFI #002

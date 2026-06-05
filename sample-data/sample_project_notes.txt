@@ -1,0 +1,144 @@
+MAPLE STREET MIXED-USE DEVELOPMENT
+Weekly Project Meeting Minutes
+Date: June 2, 2026
+Time: 10:00 AM — 11:45 AM
+Location: On-site project trailer, 445 Maple Street
+
+ATTENDEES:
+- Jason Whitfield, Project Manager — Horizon Build Group
+- Derek Chen, Superintendent — Horizon Build Group
+- Maria Santos, Owner Representative — Maple Street Partners LLC
+- Lisa Park, Architect — Silverline Architecture
+- Tom Russo, Structural Engineer — Apex Structural Engineers
+- Karen Webb, MEP Coordinator — Webb Engineering
+- (Absent) Sarah Kim, Civil Engineer — Terrain Civil
+
+DISTRIBUTION: All attendees + project file
+
+====================================================================
+
+1. SCHEDULE UPDATE
+
+Overall schedule status: 8 CALENDAR DAYS BEHIND
+
+Primary driver of delay: Structural steel response pending on RFI #001 (14 days overdue). Steel fabricator ABC Steel has paused shop drawing revisions and cannot commence fabrication until RFI is answered.
+
+Derek Chen reported:
+- Level 4 concrete slab is COMPLETE and 2 days ahead of baseline.
+- Masonry on the east elevation is 5 days behind. Crew shortage cited.
+- Site work and utilities: on schedule.
+- MEP rough-in cannot begin until structural steel is set.
+
+CRITICAL MILESTONE: Steel delivery June 15 — currently AT RISK.
+
+Tom Russo committed: RFI #001 answer will be issued by end of business June 5, 2026.
+
+Action required: If no response by noon June 3, Jason Whitfield will escalate to Apex principal.
+
+--------------------------------------------------------------------
+
+2. RFI STATUS — CRITICAL ITEMS
+
+RFI #001 (Beam size discrepancy — Level 3):
+- 14 days outstanding. CRITICAL PATH.
+- Tom Russo: "We identified the discrepancy. Coordinating with the original detailer. Answer will be issued Friday June 5."
+- Impact if delayed beyond June 5: Steel delivery slides from June 15 to June 22+. This will delay Level 3 and 4 framing and push the entire MEP rough-in schedule.
+
+RFI #004 (Window glazing U-value):
+- Lisa Park: "Our energy consultant Green Building Solutions received the RFI last week. They are evaluating two alternate glazing products. We expect a response by June 9."
+- Owner (Maria Santos) should be aware: there may be a cost impact if a higher-performance glazing system is required. Estimate TBD from glazing contractor Clearview Windows once alternate spec is confirmed.
+- NOTE: Submittal S-003 (windows) is already under review. If the spec changes, a new submittal may be required, further pushing the 12-week lead time. This is a risk to the August window installation target.
+
+RFI #006 (Elevator pit waterproofing — substitution request):
+- Owner response required by June 5.
+- Maria Santos: "I need to discuss with the ownership group. The $4,800 savings is not significant enough to override the spec without their input. I'll have a decision by Thursday June 5."
+- Derek Chen: Elevator pit pour is June 10. Waterproofing material must be on-site before pour. Lead time on either product is 3–5 days.
+- ACTION: Maria Santos to provide decision by June 5, 2026.
+
+--------------------------------------------------------------------
+
+3. SUBMITTAL STATUS — CRITICAL ITEMS
+
+S-003 (Windows — Type A):
+- Lisa Park confirmed receipt on June 1. 3-week A/E review period = return approximately June 22.
+- Fabrication lead time: 12 weeks after approval = delivery approximately September 15.
+- This is 2 weeks later than the baseline window installation start (September 1). Project team needs to evaluate schedule impact.
+- ACTION: Lisa Park to fast-track review if possible.
+
+S-006 (Roofing — Revise and Resubmit):
+- Topside Roofing confirmed resubmittal by June 7, 2026.
+- Karen Webb to confirm receipt when resubmittal arrives.
+
+S-009 (Fire Sprinkler Shop Drawings):
+- NOT YET TRANSMITTED to fire protection engineer.
+- Karen Webb flagged this as a serious concern. Sprinkler rough-in is 45 days away. Review takes 3 weeks minimum.
+- FireGuard Systems representative confirmed they have completed the drawings but have not transmitted them.
+- ACTION: Karen Webb to call FireGuard TODAY and get transmission confirmed before end of business June 2.
+
+S-011 (Steel — Resubmittal):
+- Cannot be initiated until RFI #001 is answered.
+- ABC Steel needs 5 business days to revise after receiving RFI answer.
+- If RFI answered June 5 → resubmittal June 12 → architect review 5 days → approval June 17 → too late for June 15 delivery.
+- Derek Chen: "We need to ask ABC Steel to work over the weekend if necessary."
+
+--------------------------------------------------------------------
+
+4. CHANGE ORDERS AND COST ISSUES
+
+PCO #012 — HVAC Equipment Upgrade:
+- Owner (Maria Santos) requested high-efficiency RTUs in lieu of specified standard units.
+- Pacific Mechanical pricing: $42,000 upcharge.
+- Maria Santos: "I need to review this against our contingency. We'll respond by June 9."
+
+PCO #013 — Additional Site Lighting:
+- City Public Works required 2 additional light poles at parking lot entry (safety requirement).
+- Horizon pricing: $8,500. Standard owner-directed change.
+- Maria Santos authorized this change verbally. Formal written authorization pending.
+
+PCO #014 — Contaminated Soil Removal (UNBUDGETED RISK):
+- During excavation in NE corner of site on May 28, crew encountered visually contaminated soil (petroleum odor, discoloration) in approximately a 40' x 30' area.
+- Environmental firm Enviro-Solutions is on-site sampling. Lab results expected June 5.
+- Preliminary estimate from Enviro-Solutions: $50,000 to $150,000 depending on soil classification and disposal requirements.
+- Owner contingency remaining (before PCOs #012-014): approximately $185,000.
+- If PCO #014 comes in at high end ($150,000) plus PCO #012 ($42,000) plus PCO #013 ($8,500), total new PCOs = $200,500 — which EXCEEDS the remaining contingency by $15,500.
+- This is a significant financial risk. Owner and contractor must review contract language on unforeseen conditions.
+- ACTION: Jason Whitfield to provide environmental cost estimate to owner within 48 hours of receipt from Enviro-Solutions.
+- ACTION: Maria Santos to engage owner's legal counsel to review unforeseen conditions contract language.
+
+--------------------------------------------------------------------
+
+5. SAFETY
+
+Incidents this week: NONE.
+
+Safety observations:
+- Pacific Plumbing worker observed on Level 2 without fall protection on May 28 (Wednesday).
+- A written warning was issued to Pacific Plumbing foreman.
+- Derek Chen: "One more violation and Pacific Plumbing's crew will be removed from the site."
+- Faded hard hat zone signs on south entry need to be replaced — visibility is poor.
+
+--------------------------------------------------------------------
+
+6. ACTION ITEMS
+
+ID | Owner | Action | Due Date
+A1 | Jason Whitfield | Follow up with Tom Russo (Apex) on RFI #001 — if no response by noon June 3, escalate to Apex principal | June 3, 2026
+A2 | Tom Russo | Issue RFI #001 formal written response | June 5, 2026
+A3 | Maria Santos | Provide owner decision on elevator pit waterproofing (RFI #006) | June 5, 2026
+A4 | Maria Santos | Provide written authorization for PCO #013 (site lighting) | June 5, 2026
+A5 | Maria Santos | Respond to PCO #012 (HVAC upgrade) | June 9, 2026
+A6 | Karen Webb | Call FireGuard Systems today — confirm S-009 transmitted to engineer by EOB June 2 | June 2, 2026 (TODAY)
+A7 | Lisa Park | Confirm energy consultant response timeline on RFI #004 to full team | June 5, 2026
+A8 | Derek Chen | Issue written cure notice to masonry subcontractor regarding 5-day schedule delay on east elevation | June 4, 2026
+A9 | Derek Chen | Replace faded hard hat zone signs at south entry | June 5, 2026
+A10 | Jason Whitfield | Provide PCO #014 environmental cost estimate to owner within 48 hours of Enviro-Solutions report | Within 48 hours of report (estimated June 7)
+A11 | Maria Santos | Engage legal counsel to review unforeseen conditions clause re: PCO #014 | June 7, 2026
+A12 | Jason Whitfield | Coordinate with ABC Steel on weekend work to accelerate S-011 resubmittal after RFI #001 answer | June 5, 2026
+
+--------------------------------------------------------------------
+
+7. NEXT MEETING
+
+Date: June 9, 2026
+Time: 10:00 AM
+Location: On-site project trailer, 445 Maple Street
